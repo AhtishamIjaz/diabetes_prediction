@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtualenv
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional: ignore dataset or model if you don't want them in repo
+# data/
+# model/
